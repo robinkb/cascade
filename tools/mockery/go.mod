@@ -1,6 +1,6 @@
 module github.com/robinkb/cascade/tools/mockery
 
-go 1.26.7
+go 1.27.0
 
 tool github.com/vektra/mockery/v3
 
