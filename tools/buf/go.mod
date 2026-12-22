@@ -1,6 +1,6 @@
 module github.com/robinkb/cascade/tools/buf
 
-go 1.26.7
+go 1.27.0
 
 require (
 	buf.build/gen/go/bufbuild/bufplugin/protocolbuffers/go v1.36.12-20261002170247-538130002972.2 // indirect
